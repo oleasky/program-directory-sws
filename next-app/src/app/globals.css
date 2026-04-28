@@ -9,7 +9,9 @@
   --color-paper: #ffffff;
   --color-navy: rgb(0, 75, 135);
   --color-navy-deep: rgb(0, 53, 95);
+  --color-navy-muted: rgb(0, 60, 108);
   --color-blue: rgb(0, 105, 191);
+  --color-teal: rgb(0, 148, 144);
   --color-teal-bg: rgb(224, 241, 241);
   --color-teal-bg-2: rgb(239, 248, 255);
   --color-yellow: rgb(247, 202, 15);
@@ -51,6 +53,82 @@ body {
   padding: 0;
 }
 
+/* ─── Slide entrance animations ────────────────────────────── */
+@keyframes slideContentIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes accentGrow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes numberDrift {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Staggered entrance for direct children of active slides */
+.deck-slide[style*="opacity: 1"] > section > * > * {
+  animation: slideContentIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.deck-slide[style*="opacity: 1"] > section > * > *:nth-child(1) {
+  animation-delay: 0.05s;
+}
+.deck-slide[style*="opacity: 1"] > section > * > *:nth-child(2) {
+  animation-delay: 0.12s;
+}
+.deck-slide[style*="opacity: 1"] > section > * > *:nth-child(3) {
+  animation-delay: 0.19s;
+}
+.deck-slide[style*="opacity: 1"] > section > * > *:nth-child(4) {
+  animation-delay: 0.26s;
+}
+.deck-slide[style*="opacity: 1"] > section > * > *:nth-child(5) {
+  animation-delay: 0.33s;
+}
+.deck-slide[style*="opacity: 1"] > section > * > *:nth-child(6) {
+  animation-delay: 0.40s;
+}
+
+/* Accent line grow-in */
+.deck-slide[style*="opacity: 1"] .accent-line {
+  animation: accentGrow 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+  transform-origin: left center;
+}
+
+/* Section divider background numbers */
+.deck-slide[style*="opacity: 1"] .section-bg-number {
+  animation: numberDrift 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+
 /* ─── Print support ─────────────────────────────────────────── */
 @page {
   size: 1920px 1080px;
@@ -70,5 +148,6 @@ body {
   * {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
+    animation: none !important;
   }
 }

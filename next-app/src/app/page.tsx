@@ -21,12 +21,6 @@ import { Slide19 } from "@/components/slides/Slide19";
 import { Slide20 } from "@/components/slides/Slide20";
 import { Slide21 } from "@/components/slides/Slide21";
 import { Slide22 } from "@/components/slides/Slide22";
-import { Slide23 } from "@/components/slides/Slide23";
-import { Slide24 } from "@/components/slides/Slide24";
-import { Slide25 } from "@/components/slides/Slide25";
-import { Slide26 } from "@/components/slides/Slide26";
-import { Slide27 } from "@/components/slides/Slide27";
-import { Slide28 } from "@/components/slides/Slide28";
 
 export default function Home() {
   return (
@@ -53,12 +47,6 @@ export default function Home() {
       <Slide20 />
       <Slide21 />
       <Slide22 />
-      <Slide23 />
-      <Slide24 />
-      <Slide25 />
-      <Slide26 />
-      <Slide27 />
-      <Slide28 />
     </DeckStage>
   );
 }

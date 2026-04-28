@@ -11,7 +11,7 @@ export function Insight({ children, className, style }: InsightProps) {
   return (
     <blockquote
       className={cn(
-        "border-l-[6px] border-yellow py-2 pl-6",
+        "relative border-l-[6px] border-yellow py-2 pl-6",
         "text-[28px] font-light leading-snug text-ink",
         "[&_strong]:font-bold [&_strong]:text-navy",
         className

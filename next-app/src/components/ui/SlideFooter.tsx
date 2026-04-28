@@ -11,7 +11,8 @@ export function SlideFooter({ brand, sectionTag, pageNum }: SlideFooterProps) {
     <footer
       className={cn(
         "absolute bottom-0 left-0 right-0 h-[56px] border-t border-line",
-        "flex items-center justify-between px-[128px]"
+        "flex items-center justify-between px-[128px]",
+        "bg-gradient-to-r from-paper via-paper to-[#fafbfb]"
       )}
     >
       <span className="text-[14px] font-bold uppercase tracking-[0.08em] text-ink">

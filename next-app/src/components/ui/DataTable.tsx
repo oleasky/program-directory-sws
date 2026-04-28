@@ -17,9 +17,7 @@ export function DataTable({
   headerStyles,
 }: DataTableProps) {
   return (
-    <table
-      className={cn("w-full border-collapse", className)}
-    >
+    <table className={cn("w-full border-collapse", className)}>
       <thead>
         <tr>
           {headers.map((header, i) => (
@@ -42,7 +40,10 @@ export function DataTable({
         {rows.map((row, rowIdx) => (
           <tr
             key={rowIdx}
-            className={cn(rowIdx % 2 === 1 && "bg-[#fafbfb]")}
+            className={cn(
+              "transition-colors duration-100",
+              rowIdx % 2 === 1 ? "bg-[#f5f6f7]" : "bg-paper"
+            )}
           >
             {row.map((cell, cellIdx) => (
               <td
