@@ -84,7 +84,7 @@ const annotations = [
 
 export function Slide12() {
   return (
-    <section data-screen-label="12 Card anatomy" className="relative h-full w-full">
+    <section data-screen-label="19 Card anatomy" className="relative h-full w-full">
       <SlideInner>
         <Eyebrow>02 &middot; Future State</Eyebrow>
         <h2 className="mt-4 text-[64px] font-bold leading-tight text-ink">
@@ -178,7 +178,7 @@ export function Slide12() {
       <SlideFooter
         brand="EAB &middot; Site-Wide Strategy"
         sectionTag="02 &middot; Future State"
-        pageNum="12"
+        pageNum="19"
       />
     </section>
   );

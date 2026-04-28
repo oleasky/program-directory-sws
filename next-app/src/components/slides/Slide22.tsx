@@ -52,7 +52,7 @@ const headers = [
 export function Slide22() {
   return (
     <section
-      data-screen-label="22 Governance RACI"
+      data-screen-label="35 Governance RACI"
       className="relative h-full w-full"
     >
       <SlideInner>
@@ -114,39 +114,40 @@ export function Slide22() {
 
           {/* RIGHT — Lifecycle + cadence */}
           <div style={{ flex: 1 }} className="flex flex-col gap-3.5">
-            <Card>
-              <h4 className="text-[20px] font-bold text-ink">
-                Content lifecycle loop
+            <Card className="p-5">
+              <h4 className="text-[18px] font-bold text-ink">
+                Program lifecycle states
               </h4>
-              <ol className="mt-3 flex list-none flex-col gap-2">
+              <ol className="mt-3 flex list-none flex-col gap-1.5">
                 {[
-                  "Draft",
-                  "Review",
-                  "Publish",
-                  "Monitor",
-                  "Re-review",
-                  "Retire",
-                ].map((step, i) => (
-                  <li key={step} className="flex items-center gap-3 text-lg font-light text-ink">
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-navy text-[13px] font-bold text-paper">
+                  { step: "Draft", desc: "Not public" },
+                  { step: "Review", desc: "Awaiting approval" },
+                  { step: "Active", desc: "Accepting interest" },
+                  { step: "Paused", desc: "Temporarily closed" },
+                  { step: "Teach-out", desc: "Current students only" },
+                  { step: "Archived", desc: "Redirected" },
+                ].map((s, i) => (
+                  <li key={s.step} className="flex items-center gap-3 text-[15px] font-light text-ink">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-navy text-[11px] font-bold text-paper">
                       {i + 1}
                     </span>
-                    {step}
+                    <strong className="font-medium">{s.step}</strong>
+                    <span className="text-ink-soft">&mdash; {s.desc}</span>
                   </li>
                 ))}
               </ol>
             </Card>
 
-            <Card variant="teal">
-              <p className="text-[13px] font-bold uppercase tracking-wider text-navy">
+            <Card variant="teal" className="p-5">
+              <p className="text-[12px] font-bold uppercase tracking-wider text-navy">
                 Minimum viable cadence
               </p>
               <CheckList
                 variant="teal"
-                className="mt-3"
+                className="mt-2 text-[14px]"
                 items={[
                   <>
-                    <strong>Weekly:</strong> broken-link & 404 scan
+                    <strong>Weekly:</strong> broken-link &amp; 404 scan
                   </>,
                   <>
                     <strong>Monthly:</strong> new / suspended program sync
@@ -155,8 +156,25 @@ export function Slide22() {
                     <strong>Quarterly:</strong> full content accuracy review
                   </>,
                   <>
-                    <strong>Annually:</strong> taxonomy & IA health check
+                    <strong>Annually:</strong> taxonomy &amp; IA health check
                   </>,
+                ]}
+              />
+            </Card>
+
+            <Card variant="yellow" className="p-5">
+              <p className="text-[12px] font-bold uppercase tracking-wider text-ink">
+                Governance acceptance criteria
+              </p>
+              <CheckList
+                variant="yellow"
+                className="mt-2 text-[13px]"
+                items={[
+                  "Every active program has a named content owner.",
+                  "Every active program has a review date.",
+                  "Every active program has a canonical URL.",
+                  "Missing required fields trigger a CMS warning.",
+                  "Past-due programs appear in a governance dashboard.",
                 ]}
               />
             </Card>
@@ -167,7 +185,7 @@ export function Slide22() {
       <SlideFooter
         brand="EAB &middot; Site-Wide Strategy"
         sectionTag="03 &middot; Implementation"
-        pageNum="22"
+        pageNum="35"
       />
     </section>
   );

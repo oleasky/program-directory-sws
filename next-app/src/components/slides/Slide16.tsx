@@ -4,22 +4,22 @@ import { Eyebrow } from "@/components/ui";
 import { Card } from "@/components/ui";
 import { Tag } from "@/components/ui";
 import { Insight } from "@/components/ui";
-import { Placeholder } from "@/components/ui";
+
 
 const stats = [
   { variant: "teal" as const, value: "+48%", label: "Program-page sessions from directory" },
   { variant: "yellow" as const, value: "+31%", label: "RFI submissions from program pages" },
   { variant: "sand" as const, value: "−62%", label: "Directory bounce rate on mobile" },
-  { variant: "violet" as const, value: "3.1×", label: 'Google "Program Finder" impressions' },
+  { variant: "violet" as const, value: "3.1×", label: "program-related search impressions (Google Search Console)" },
 ];
 
 export function Slide16() {
   return (
-    <section data-screen-label="16 Case study" className="relative h-full w-full">
+    <section data-screen-label="24 Case study" className="relative h-full w-full">
       <SlideInner>
         <Eyebrow>02 &middot; Future State</Eyebrow>
         <h2 className="mt-4 text-[64px] font-bold leading-tight text-ink">
-          Case study &mdash; Westlake State
+          Case study &mdash; Westlake State (fake)
         </h2>
 
         <div className="flex flex-1 items-stretch gap-12">
@@ -28,6 +28,10 @@ export function Slide16() {
             <p className="text-2xl font-light leading-relaxed text-ink">
               A regional comprehensive with ~12k students and a Drupal 10 CMS.
               Rebuilt their directory in 14 weeks using the principles in this document.
+            </p>
+            <p className="mt-2 text-base italic text-ink-soft">
+              Illustrative case study based on common implementation patterns.
+              Actual results depend on traffic, implementation quality, analytics setup, and institutional context.
             </p>
 
             <div className="mt-4 grid grid-cols-2 gap-5">
@@ -54,9 +58,13 @@ export function Slide16() {
             {/* Before */}
             <div className="flex min-w-0 flex-1 flex-col">
               <Tag className="mb-3 self-start">Before</Tag>
-              <Placeholder height="420px" className="flex-1 border border-line text-xs">
-                Screenshot &middot; Before directory
-              </Placeholder>
+              <div className="flex-1 overflow-hidden rounded-lg border border-line">
+                <img
+                  src="/images/westlake-state-program-directory-before.png"
+                  alt="Westlake State program directory before redesign"
+                  className="h-full w-full object-cover object-top"
+                />
+              </div>
               <p className="mt-2 text-sm font-light leading-relaxed text-ink-soft">
                 180 programs &middot; A&ndash;Z only &middot; single search box &middot; no
                 filters &middot; ~38% bounce.
@@ -66,16 +74,13 @@ export function Slide16() {
             {/* After */}
             <div className="flex min-w-0 flex-1 flex-col">
               <Tag variant="yellow" className="mb-3 self-start">After</Tag>
-              <Placeholder
-                height="420px"
-                className="flex-1 border border-line text-xs"
-                style={{
-                  backgroundImage:
-                    "repeating-linear-gradient(45deg,#fef7d6 0 12px,#fffbe6 12px 24px)",
-                }}
-              >
-                Screenshot &middot; After directory
-              </Placeholder>
+              <div className="flex-1 overflow-hidden rounded-lg border border-line">
+                <img
+                  src="/images/westlake-state-program-directory-after.png"
+                  alt="Westlake State program directory after redesign"
+                  className="h-full w-full object-cover object-top"
+                />
+              </div>
               <p className="mt-2 text-sm font-light leading-relaxed text-ink-soft">
                 Same 180 programs &middot; intent picker &middot; combinable facets &middot;
                 compare tray &middot; ~14% bounce.
@@ -88,7 +93,7 @@ export function Slide16() {
       <SlideFooter
         brand="EAB &middot; Site-Wide Strategy"
         sectionTag="02 &middot; Future State"
-        pageNum="16"
+        pageNum="24"
       />
     </section>
   );

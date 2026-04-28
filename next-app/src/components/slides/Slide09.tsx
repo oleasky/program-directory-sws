@@ -36,7 +36,7 @@ function scoreColor(score: number) {
 export function Slide09() {
   return (
     <section
-      data-screen-label="09 Maturity scorecard"
+      data-screen-label="14 Maturity scorecard"
       className="relative h-full w-full"
     >
       <SlideInner>
@@ -150,7 +150,7 @@ export function Slide09() {
       <SlideFooter
         brand="EAB · Site-Wide Strategy"
         sectionTag="01 · Current State"
-        pageNum="09"
+        pageNum="14"
       />
     </section>
   );

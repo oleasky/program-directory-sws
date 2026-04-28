@@ -7,7 +7,7 @@ import { SwotQuadrant } from "@/components/ui";
 export function Slide08() {
   return (
     <section
-      data-screen-label="08 SWOT"
+      data-screen-label="13 SWOT"
       className="relative h-full w-full"
     >
       <SlideInner>
@@ -66,7 +66,7 @@ export function Slide08() {
             tag="External / Positive"
             items={[
               <>
-                <strong>Structured data adoption</strong> &mdash; adding <code className="rounded bg-white/60 px-1 py-0.5 font-mono text-[14px]">EducationalOccupationalProgram</code> schema could improve rich-result visibility in Google.
+                <strong>Structured data adoption</strong> &mdash; adding <code className="rounded bg-white/60 px-1 py-0.5 font-mono text-[14px]">EducationalOccupationalProgram</code> schema can help describe programs in a machine-readable way, improving interpretability for search engines and AI assistants.
               </>,
               <>
                 <strong>Career-outcome integration</strong> &mdash; linking BLS or Lightcast data to programs would add high-value decision content.
@@ -89,7 +89,7 @@ export function Slide08() {
                 <strong>Competitor parity</strong> &mdash; peer institutions are shipping faceted, card-rich directories; standing still means falling behind.
               </>,
               <>
-                <strong>AI search displacement</strong> &mdash; ChatGPT / Gemini can surface program details without a campus visit; weak structured data amplifies this risk.
+                <strong>AI-mediated discovery</strong> &mdash; AI assistants and answer engines may summarize program information before students visit the institution&rsquo;s site. Pages with crawlable content, consistent naming, canonical URLs, structured data, and clear headings are easier for machines to interpret and cite.
               </>,
               <>
                 <strong>Enrollment cliff pressure</strong> &mdash; declining demographics mean fewer prospects; each bounce from the directory has a higher cost.
@@ -105,7 +105,7 @@ export function Slide08() {
       <SlideFooter
         brand="EAB · Site-Wide Strategy"
         sectionTag="01 · Current State"
-        pageNum="08"
+        pageNum="13"
       />
     </section>
   );

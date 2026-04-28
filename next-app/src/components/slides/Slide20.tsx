@@ -33,8 +33,9 @@ const directoryItems = [
     filters&rdquo;) shift focus to results.
   </>,
   <>
-    <strong>Target size.</strong> Filter chips and card CTAs &ge; 44&times;44
-    CSS px per WCAG 2.5.8.
+    <strong>Target size.</strong> WCAG 2.2 AA minimum 24&times;24 CSS px
+    for all interactive targets; recommended 44&times;44 for high-frequency
+    touch targets (filters, chips, card CTAs, sticky buttons).
   </>,
   <>
     <strong>Contrast.</strong> 4.5:1 for body text, 3:1 for large text and UI
@@ -94,7 +95,7 @@ const programItems = [
 export function Slide20() {
   return (
     <section
-      data-screen-label="20 Accessibility baseline"
+      data-screen-label="31 Accessibility baseline"
       className="relative h-full w-full"
     >
       <SlideInner>
@@ -134,7 +135,7 @@ export function Slide20() {
       <SlideFooter
         brand="EAB &middot; Site-Wide Strategy"
         sectionTag="03 &middot; Implementation"
-        pageNum="20"
+        pageNum="31"
       />
     </section>
   );

@@ -34,7 +34,7 @@ const programRows: [React.ReactNode, "yes" | "no" | "part"][] = [
 export function Slide05() {
   return (
     <section
-      data-screen-label="05 Essential content checklist"
+      data-screen-label="10 Essential content checklist"
       className="relative h-full w-full"
     >
       <SlideInner>
@@ -77,7 +77,7 @@ export function Slide05() {
       <SlideFooter
         brand="EAB · Site-Wide Strategy"
         sectionTag="01 · Current State"
-        pageNum="05"
+        pageNum="10"
       />
     </section>
   );

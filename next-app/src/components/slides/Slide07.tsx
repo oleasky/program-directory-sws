@@ -91,7 +91,7 @@ const categories: CategoryCard[] = [
 export function Slide07() {
   return (
     <section
-      data-screen-label="07 UX issues taxonomy"
+      data-screen-label="12 UX issues taxonomy"
       className="relative h-full w-full"
     >
       <SlideInner>
@@ -140,7 +140,7 @@ export function Slide07() {
       <SlideFooter
         brand="EAB · Site-Wide Strategy"
         sectionTag="01 · Current State"
-        pageNum="07"
+        pageNum="12"
       />
     </section>
   );

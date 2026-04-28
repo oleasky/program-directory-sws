@@ -34,7 +34,7 @@ const iaItems = [
 
 export function Slide13() {
   return (
-    <section data-screen-label="13 Future state graybox" className="relative h-full w-full">
+    <section data-screen-label="20 Future state graybox" className="relative h-full w-full">
       <SlideInner>
         <Eyebrow>02 &middot; Future State</Eyebrow>
         <h2 className="mt-4 text-[64px] font-bold leading-tight text-ink">
@@ -141,7 +141,7 @@ export function Slide13() {
       <SlideFooter
         brand="EAB &middot; Site-Wide Strategy"
         sectionTag="02 &middot; Future State"
-        pageNum="13"
+        pageNum="20"
       />
     </section>
   );

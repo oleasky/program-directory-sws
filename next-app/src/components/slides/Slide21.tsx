@@ -84,7 +84,7 @@ const funnelItems = [
 export function Slide21() {
   return (
     <section
-      data-screen-label="21 Measurement"
+      data-screen-label="33 Measurement"
       className="relative h-full w-full"
     >
       <SlideInner>
@@ -131,21 +131,40 @@ export function Slide21() {
           </Card>
         </div>
 
-        <Insight className="mt-6">
-          The single number to watch:{" "}
-          <strong>
-            percentage of program_view events that reach an RFI, apply, or
-            visit CTA click
-          </strong>
-          . That conversion rate is the health metric for the entire directory
-          experience.
-        </Insight>
+        <div className="mt-4 flex items-stretch gap-6">
+          <Card variant="navy" className="flex-1 p-5">
+            <span className="text-xs font-bold uppercase tracking-wider text-yellow">
+              KPI spotlight
+            </span>
+            <p className="mt-2 text-[18px] font-light leading-relaxed text-paper">
+              <strong className="font-bold text-yellow">CTA conversion rate</strong> &mdash;
+              percentage of{" "}
+              <code className="rounded bg-white/10 px-1.5 py-0.5 text-[14px] font-medium text-paper">
+                program_view
+              </code>{" "}
+              events that reach an RFI, apply, or visit CTA click. This is the health metric
+              for the entire directory experience.
+            </p>
+          </Card>
+
+          <Card variant="teal" className="flex-1 p-5">
+            <span className="text-xs font-bold uppercase tracking-wider text-navy">
+              Optimization loop
+            </span>
+            <p className="mt-2 text-[16px] font-light leading-relaxed text-ink">
+              Events are the foundation, but measurement only matters when connected to an
+              optimization cycle: baseline &rarr; instrument &rarr; monitor &rarr; diagnose &rarr;
+              improve &rarr; validate &rarr; govern. See the Analytics &amp; Optimization Loop
+              slide for the full framework.
+            </p>
+          </Card>
+        </div>
       </SlideInner>
 
       <SlideFooter
         brand="EAB &middot; Site-Wide Strategy"
         sectionTag="03 &middot; Implementation"
-        pageNum="21"
+        pageNum="33"
       />
     </section>
   );

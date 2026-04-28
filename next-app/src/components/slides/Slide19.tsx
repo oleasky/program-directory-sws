@@ -45,11 +45,11 @@ const jsonLd = `<script type="application/ld+json">
 
 export function Slide19() {
   return (
-    <section data-screen-label="19 Structured data" className="relative h-full w-full">
+    <section data-screen-label="28 Structured data" className="relative h-full w-full">
       <SlideInner>
         <Eyebrow>03 &middot; Implementation</Eyebrow>
         <h2 className="mt-4 text-[64px] font-bold leading-tight text-ink">
-          Structured data &mdash; the highest-leverage SEO
+          Structured data &mdash; the machine-readability layer
         </h2>
 
         <div className="flex min-h-0 flex-1 items-stretch gap-12">
@@ -60,8 +60,9 @@ export function Slide19() {
               <code className="rounded bg-line px-2 py-1 text-lg font-medium">
                 EducationalOccupationalProgram
               </code>{" "}
-              makes your directory legible to Google Program Finder, AI assistants, and
-              accreditors.
+              paired with canonical URLs, BreadcrumbList markup, Organization/CollegeOrUniversity
+              markup, and consistent taxonomy, makes program information easier for search engines,
+              AI assistants, internal systems, and external reviewers to interpret.
             </p>
 
             <h4 className="mt-4 text-2xl font-bold text-ink">Required on every program page</h4>
@@ -90,7 +91,7 @@ export function Slide19() {
       <SlideFooter
         brand="EAB &middot; Site-Wide Strategy"
         sectionTag="03 &middot; Implementation"
-        pageNum="19"
+        pageNum="28"
       />
     </section>
   );

@@ -44,7 +44,7 @@ const programCards = [
 export function Slide06() {
   return (
     <section
-      data-screen-label="06 Annotated audit"
+      data-screen-label="11 Annotated audit"
       className="relative h-full w-full"
     >
       <SlideInner>
@@ -206,7 +206,7 @@ export function Slide06() {
       <SlideFooter
         brand="EAB · Site-Wide Strategy"
         sectionTag="01 · Current State"
-        pageNum="06"
+        pageNum="11"
       />
     </section>
   );

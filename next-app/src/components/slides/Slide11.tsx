@@ -33,8 +33,11 @@ const principles = [
         <code className="rounded bg-line px-1.5 py-0.5 text-[16px] font-medium">
           Schema.org EducationalOccupationalProgram
         </code>{" "}
-        markup gives Google the fields it needs for rich results, sitelinks, and
-        program carousels.
+        markup can help describe academic programs in a machine-readable way. Paired with{" "}
+        <code className="rounded bg-line px-1.5 py-0.5 text-[16px] font-medium">BreadcrumbList</code>{" "}
+        and{" "}
+        <code className="rounded bg-line px-1.5 py-0.5 text-[16px] font-medium">Course</code>{" "}
+        structured data, it improves interpretability but does not guarantee rich results.
       </>
     ),
   },
@@ -47,7 +50,7 @@ const principles = [
 
 export function Slide11() {
   return (
-    <section data-screen-label="11 Six principles" className="relative h-full w-full">
+    <section data-screen-label="18 Six principles" className="relative h-full w-full">
       <SlideInner>
         <Eyebrow>02 &middot; Future State</Eyebrow>
         <h2 className="mt-4 text-[64px] font-bold leading-tight text-ink">
@@ -75,7 +78,7 @@ export function Slide11() {
       <SlideFooter
         brand="EAB &middot; Site-Wide Strategy"
         sectionTag="02 &middot; Future State"
-        pageNum="11"
+        pageNum="18"
       />
     </section>
   );

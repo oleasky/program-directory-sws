@@ -2,7 +2,7 @@ import { SectionDivider } from "@/components/ui";
 
 export function Slide17() {
   return (
-    <section data-screen-label="17 Section 03 divider" className="relative h-full w-full">
+    <section data-screen-label="25 Section 03 divider" className="relative h-full w-full">
       <SectionDivider
         partLabel="Part 3 of 3"
         title={`Implementation\nPatterns`}

@@ -105,7 +105,7 @@ interface DeckStageProps {
 }
 
 export function DeckStage({ children }: DeckStageProps) {
-  const total = React.Children.count(children);
+  const total = React.Children.toArray(children).length;
 
   return (
     <DeckProvider total={total}>

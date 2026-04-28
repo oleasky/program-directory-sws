@@ -95,9 +95,27 @@ const tableRows: {
     owner: "Registrar",
   },
   {
+    field: <><Code>canonical_url</Code></>,
+    tier: <Tag variant="navy" className="px-2 py-0.5 text-[11px]">Required</Tag>,
+    powers: "SEO, governance, schema",
+    owner: "CMS / Mktg",
+  },
+  {
+    field: <><Code>redirect_target_url</Code></>,
+    tier: <span className="inline-block rounded-full px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider" style={{ background: "#e6dcf2", color: "#5a3ea0" }}>Conditional</span>,
+    powers: "Retired program handling",
+    owner: "CMS / Mktg",
+  },
+  {
     field: <><Code>last_reviewed_at</Code>, <Code>content_owner</Code></>,
     tier: <Tag variant="navy" className="px-2 py-0.5 text-[11px]">Required</Tag>,
     powers: "Governance dashboard",
+    owner: "Mktg ops",
+  },
+  {
+    field: <><Code>next_review_due</Code></>,
+    tier: <Tag variant="navy" className="px-2 py-0.5 text-[11px]">Required</Tag>,
+    powers: "Review cadence, stale alerts",
     owner: "Mktg ops",
   },
 ];
@@ -113,7 +131,7 @@ const downstreamItems = [
 
 export function Slide15() {
   return (
-    <section data-screen-label="15 Content model" className="relative h-full w-full">
+    <section data-screen-label="22 Content model" className="relative h-full w-full">
       <SlideInner>
         <Eyebrow>02 &middot; Future State</Eyebrow>
         <h2 className="mt-4 text-[64px] font-bold leading-tight text-ink">
@@ -172,6 +190,23 @@ export function Slide15() {
                 failing review = program flagged as stale in the CMS dashboard.
               </p>
             </Card>
+
+            <Card variant="violet" className="p-5">
+              <span className="text-xs font-bold uppercase tracking-wider" style={{ color: "#5a3ea0" }}>Controlled vocabularies</span>
+              <CheckList
+                items={[
+                  "Academic level",
+                  "Credential type",
+                  "Interest area",
+                  "Modality",
+                  "Campus / location",
+                  "Start term",
+                  "Program status",
+                ]}
+                variant="teal"
+                className="mt-2 text-[13px]"
+              />
+            </Card>
           </div>
         </div>
       </SlideInner>
@@ -179,7 +214,7 @@ export function Slide15() {
       <SlideFooter
         brand="EAB &middot; Site-Wide Strategy"
         sectionTag="02 &middot; Future State"
-        pageNum="15"
+        pageNum="22"
       />
     </section>
   );

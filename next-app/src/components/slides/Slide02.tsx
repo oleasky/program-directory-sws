@@ -37,28 +37,33 @@ export function Slide02() {
             <Card variant="teal">
               <StatBlock
                 value="3.2×"
-                label="RFI rate on program pages vs. campus-life pages (EAB benchmark, 2024)"
+                label="RFI rate on program pages vs. campus-life pages (Illustrative — validate with client analytics)"
               />
             </Card>
             <Card variant="yellow">
               <StatBlock
-                value="57%"
-                label="of prospective students report abandoning a .edu site because they couldn't find the program info they needed"
+                value=""
+                label="Prospective students are more likely to abandon the site when they cannot quickly find program information, compare options, or identify the next step."
               />
             </Card>
             <Card variant="sand">
               <StatBlock
                 value="18s"
-                label="median time before a user bounces from a program-directory page with no filtering or search"
+                label="median time before a user bounces from a program-directory page with no filtering or search (Directional estimate)"
               />
             </Card>
             <Card variant="violet">
               <StatBlock
                 value="41%"
-                label="of .edu directories fail at least one WCAG 2.2 AA criterion on core filter and card elements"
+                label="of .edu directories fail at least one WCAG 2.2 AA criterion on core filter and card elements (Illustrative benchmark)"
               />
             </Card>
           </div>
+
+          <p className="mt-4 text-sm font-light italic text-ink-soft">
+            Metrics labeled &ldquo;Illustrative&rdquo; or &ldquo;Directional&rdquo; should be
+            validated with client-specific analytics during Phase 1 discovery.
+          </p>
         </div>
       </SlideInner>
 
