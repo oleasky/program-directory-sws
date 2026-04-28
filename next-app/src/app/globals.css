@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/* ─── Design tokens ─────────────────────────────────────────── */
+@theme inline {
+  /* Core palette */
+  --color-ink: rgb(51, 63, 72);
+  --color-ink-soft: rgba(51, 63, 72, 0.7);
+  --color-ink-2: rgb(30, 30, 30);
+  --color-paper: #ffffff;
+  --color-navy: rgb(0, 75, 135);
+  --color-navy-deep: rgb(0, 53, 95);
+  --color-blue: rgb(0, 105, 191);
+  --color-teal-bg: rgb(224, 241, 241);
+  --color-teal-bg-2: rgb(239, 248, 255);
+  --color-yellow: rgb(247, 202, 15);
+  --color-yellow-pale: rgb(254, 252, 205);
+  --color-yellow-bright: rgb(255, 205, 0);
+  --color-orange: rgb(217, 104, 0);
+  --color-orange-pale: rgb(251, 226, 195);
+  --color-orange-soft: rgb(247, 198, 135);
+  --color-sand: rgb(250, 247, 237);
+  --color-cream: rgb(255, 238, 218);
+  --color-line: rgb(234, 235, 236);
+  --color-line-2: rgb(211, 212, 213);
+  --color-violet: rgb(92, 89, 138);
+  --color-violet-pale: rgb(214, 213, 234);
+  --color-good: #2e7d5b;
+  --color-warn: #d97706;
+  --color-bad: #b23a3a;
+  --color-info: rgb(0, 75, 135);
+
+  /* Fonts */
+  --font-sans: var(--font-mulish), "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-jetbrains), "Courier New", monospace;
+
+  /* Slide dimensions */
+  --width-slide: 1920px;
+  --height-slide: 1080px;
+}
+
+/* ─── Base ──────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── Print support ─────────────────────────────────────────── */
+@page {
+  size: 1920px 1080px;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
